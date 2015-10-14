@@ -7,3 +7,11 @@ Here you can see a text block beeing draged into a comparison block's connection
 The indicator can be included to any blockly project simply by appending a script tag to the index.html after any other scripts:
 ```html
 <script src="typeIndicator.js"></script>
+```
+
+
+Colours can be changed by calling:
+```
+Blockly.Css.setTypeIndicatorColours(near, far, occupied)
+```
+Where near ist the colour for a connection in connecting range, far for all other type compatible connections that are not occupied and occupied for connections that are type compatible but occupied.
